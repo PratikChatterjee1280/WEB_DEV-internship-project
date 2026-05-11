@@ -9,7 +9,7 @@ const revealOnScroll = new IntersectionObserver((entries) => {
             revealOnScroll.unobserve(entry.target);
         }
     });
-}, { threshold: 0.15 });
+}, { threshold: 0.2 });
 
 revealItems.forEach((item) => revealOnScroll.observe(item));
 
